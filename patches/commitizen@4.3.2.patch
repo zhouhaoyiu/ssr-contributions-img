@@ -1,0 +1,9 @@
+--- a/dist/configLoader/findup.js
++++ b/dist/configLoader/findup.js
+@@ -313,5 +313,5 @@
+     file = patterns.filter(function (pattern) {
+       cov_wjwib8bhg().f[1]++;
+-      var configPath = (cov_wjwib8bhg().s[5]++, _glob.default.sync(pattern, options)[0]);
++      var configPath = (cov_wjwib8bhg().s[5]++, require("glob").globSync(pattern, options)[0]);
+       cov_wjwib8bhg().s[6]++;
+       if (configPath) {

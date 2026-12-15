@@ -39,3 +39,6 @@ allowBuilds:
   sharp: true
   unrs-resolver: true
   vue-demi: true
+
+patchedDependencies:
+  commitizen@4.3.2: patches/commitizen@4.3.2.patch
